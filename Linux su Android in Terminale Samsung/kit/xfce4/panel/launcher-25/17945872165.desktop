@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=JetBrains DataGrip
+Comment=IDE per database
+Exec=/home/droid/opt/datagrip/bin/datagrip
+Icon=/home/droid/opt/datagrip/bin/datagrip.svg
+Terminal=false
+Categories=Development;IDE;Database
+StartupNotify=true
+StartupWMClass=jetbrains-datagrip
+X-XFCE-Source=file:///home/droid/.local/share/applications/datagrip.desktop

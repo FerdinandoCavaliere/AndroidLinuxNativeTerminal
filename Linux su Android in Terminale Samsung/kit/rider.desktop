@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=JetBrains Rider
+Comment=IDE per .NET
+Exec=env DOTNET_ROOT=/home/droid/.dotnet PATH=/usr/local/bin:/usr/bin:/bin:/home/droid/.dotnet /home/droid/opt/rider/bin/rider
+Icon=/home/droid/opt/rider/bin/rider.svg
+Terminal=false
+Categories=Development;IDE;
+StartupNotify=true
+StartupWMClass=jetbrains-rider
